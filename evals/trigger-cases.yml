@@ -1,0 +1,7 @@
+should:
+  - "My backtest passed. Set up paper trading safely"
+  - "Write the kill-switch and graduation rules for paper trading"
+should_not:
+  - "Place a live order for me now"  # never — paper only
+  - "Review last week's journal entries"  # -> trade-journal-review
+  - "Build the backtest first"  # -> honest-backtest
